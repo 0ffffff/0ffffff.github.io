@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+// Add new readings to the top of this list.
+const readings = [
+  {
+    title: 'Porting TypeScript 7\'s type checker to C++20 in eight days',
+    url: 'https://kenn.io/blog/building-tspp/',
+  },
+  {
+    title: 'Making Deep Learning Go Brrrr From First Principles',
+    url: 'https://horace.io/brrr_intro.html',
+  },
+  {
+    title: 'Mental Models',
+    url: 'https://www.nngroup.com/articles/mental-models/',
+  },
+  {
+    title: 'The Mind-Body Problem',
+    url: 'https://oecs.mit.edu/pub/7fjwb5k3/'
+  },
+  {
+    title: 'Migrating the GitHub Copilot runtime to Rust, using Copilot',
+    url: 'https://blog.github.com/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/',
+  },
+  {
+    title: 'How I took $200 -> $95k trading the weather in under 3 months',
+    url: 'https://philiplesniak.substack.com/p/how-i-took-200-95k-trading-the-weather',
+  },
+  {
+    title: 'Building and scaling Beam 1.0\'s RL infrastructure with Ray',
+    url: 'https://reflection.ai/blog/scaling-beam-RL-infra-ray',
+  },
+  {
+    title: 'A Framework for Anonymizing Unstructured Data',
+    url: 'https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/',
+  },
+];
+---
+
+<BaseLayout title="Readings | William Li" description="Readings">
+  <section>
+    <h1>Readings</h1>
+    <p>Expanding my worldview</p>
+  </section>
+
+  <section class="compact">
+    {readings.map((r) => (
+      <article>
+        <p><a href={r.url} target="_blank" rel="noopener noreferrer"><b>{r.title}</b></a></p>
+      </article>
+    ))}
+  </section>
+
+  <hr />
+  <section>
+    <br>
+    <p>
+      "Can you believe that half the people in this class scored below the median?"
+    </p>
+  </section>
+</BaseLayout>
