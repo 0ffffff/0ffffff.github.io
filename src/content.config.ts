@@ -1,4 +1,4 @@
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { defineCollection, z } from 'astro:content';
 
 const blog = defineCollection({
@@ -10,4 +10,12 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { blog };
+const readings = defineCollection({
+  loader: file('./src/content/readings/readings.json'),
+  schema: z.object({
+    title: z.string(),
+    url: z.string().url(),
+  }),
+});
+
+export const collections = { blog, readings };

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "harvey-graph",
+    "title": "Improving Agent Accuracy With Harvey Graph",
+    "url": "https://www.harvey.ai/blog/improving-agent-accuracy-with-harvey-graph"
+  },
+  {
+    "id": "building-tspp",
+    "title": "Porting TypeScript 7's type checker to C++20 in eight days",
+    "url": "https://kenn.io/blog/building-tspp/"
+  },
+  {
+    "id": "brrr-intro",
+    "title": "Making Deep Learning Go Brrrr From First Principles",
+    "url": "https://horace.io/brrr_intro.html"
+  },
+  {
+    "id": "mental-models",
+    "title": "Mental Models",
+    "url": "https://www.nngroup.com/articles/mental-models/"
+  },
+  {
+    "id": "mind-body-problem",
+    "title": "The Mind-Body Problem",
+    "url": "https://oecs.mit.edu/pub/7fjwb5k3/"
+  },
+  {
+    "id": "copilot-runtime-rust",
+    "title": "Migrating the GitHub Copilot runtime to Rust, using Copilot",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/"
+  },
+  {
+    "id": "trading-the-weather",
+    "title": "How I took $200 -> $95k trading the weather in under 3 months",
+    "url": "https://philiplesniak.substack.com/p/how-i-took-200-95k-trading-the-weather"
+  },
+  {
+    "id": "beam-rl-infra-ray",
+    "title": "Building and scaling Beam 1.0's RL infrastructure with Ray",
+    "url": "https://reflection.ai/blog/scaling-beam-RL-infra-ray"
+  },
+  {
+    "id": "anonymizing-unstructured-data",
+    "title": "A Framework for Anonymizing Unstructured Data",
+    "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+  }
+]
